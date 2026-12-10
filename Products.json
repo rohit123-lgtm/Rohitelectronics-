@@ -1,0 +1,14 @@
+[
+ {"id":"a1","n":"Smartphone 6GB/128GB","d":"Bada display, fast charging","p":10999,"m":0,"c":"Mobiles","img":""},
+ {"id":"a2","n":"Smartphone 4GB/64GB","d":"Budget friendly, daily use","p":7499,"m":0,"c":"Mobiles","img":""},
+ {"id":"b1","n":"32 inch LED Smart TV","d":"HD, WiFi, apps","p":12999,"m":0,"c":"TV","img":""},
+ {"id":"b2","n":"43 inch 4K Smart TV","d":"Ultra HD, Android TV","p":23999,"m":0,"c":"TV","img":""},
+ {"id":"c1","n":"Bluetooth Earbuds","d":"Mic ke saath, lamba battery","p":799,"m":0,"c":"Audio","img":""},
+ {"id":"c2","n":"Bluetooth Speaker","d":"Tez aawaz, portable","p":1299,"m":0,"c":"Audio","img":""},
+ {"id":"c3","n":"Wireless Neckband","d":"Gym aur travel ke liye","p":599,"m":0,"c":"Audio","img":""},
+ {"id":"d1","n":"33W Fast Charger","d":"Cable ke saath","p":499,"m":0,"c":"Accessories","img":""},
+ {"id":"d2","n":"Power Bank 10000mAh","d":"Do USB port","p":999,"m":0,"c":"Accessories","img":""},
+ {"id":"e1","n":"Table Fan","d":"Tez hawa, kam bijli","p":1399,"m":0,"c":"Appliances","img":""},
+ {"id":"e2","n":"Dry Iron","d":"Non stick plate","p":799,"m":0,"c":"Appliances","img":""},
+ {"id":"f1","n":"Mobile Repair (se shuru)","d":"Screen, battery, charging port","p":199,"m":0,"c":"Repair","img":""}
+]

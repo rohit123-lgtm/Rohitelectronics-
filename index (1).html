@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rohit Electronics | Urwai Gate</title>
+<style>
+:root{--bg:#eef0f5;--card:#fff;--tx:#0f1722;--mu:#5d6778;--ln:#e1e5ee;--nav:#131a22;--or:#ff9900;--br:#232f3e;--red:#cc1c39;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1016;--card:#161c26;--tx:#eef1f7;--mu:#9aa5b8;--ln:#273041;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1016;--card:#161c26;--tx:#eef1f7;--mu:#9aa5b8;--ln:#273041;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--tx);padding-bottom:84px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--nav);color:#fff;padding:10px 14px}
+.top{display:flex;align-items:center;gap:10px;max-width:1100px;margin:0 auto}
+.logo{font-weight:800;font-size:1.15rem}.logo b{color:var(--or)}
+.sp{flex:1}
+.cb{background:none;border:0;color:#fff;font-size:1.3rem;position:relative;padding:4px 8px}
+.cb i{position:absolute;top:-4px;right:-2px;background:var(--or);color:#111;font-style:normal;font-size:.7rem;font-weight:800;border-radius:99px;padding:1px 6px}
+.sr{max-width:1100px;margin:8px auto 0}
+.sr input{width:100%;padding:12px 14px;border-radius:10px;border:0;font-size:1rem;background:#fff;color:#111}
+.w{max-width:1100px;margin:0 auto;padding:0 14px}
+.hero{margin:14px 0 10px;border-radius:18px;padding:24px 20px;background:linear-gradient(120deg,#232f3e,#37475a 60%,#ff9900);color:#fff}
+.hero h1{margin:0 0 6px;font-size:clamp(1.4rem,5vw,2.3rem);line-height:1.2}
+.hero p{margin:0 0 14px;opacity:.92}
+.tr{display:flex;gap:14px;flex-wrap:wrap;color:var(--mu);font-size:.82rem;margin:0 2px 10px}
+.btn{display:inline-block;border:0;border-radius:10px;padding:11px 18px;font-weight:700;font-size:.95rem;text-decoration:none;background:var(--or);color:#111;cursor:pointer;text-align:center}
+.btn.g{background:#25d366;color:#06240f}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px}
+.chip{flex:none;padding:8px 14px;border-radius:99px;border:1px solid var(--ln);background:var(--card);color:var(--tx);font-size:.88rem;cursor:pointer}
+.chip.on{background:var(--br);color:#fff;border-color:var(--br)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}}
+.p{background:var(--card);border:1px solid var(--ln);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.im{background:#eef1ff;height:130px;display:grid;place-items:center;position:relative}
+.im svg{width:84px;height:84px}.im img{width:100%;height:100%;object-fit:cover}
+.off{position:absolute;top:8px;left:8px;background:var(--red);color:#fff;font-size:.72rem;font-weight:800;padding:2px 8px;border-radius:6px}
+.b{padding:10px;display:flex;flex-direction:column;gap:2px;flex:1}
+.b h3{margin:0;font-size:.92rem;line-height:1.25}
+.d{color:var(--mu);font-size:.78rem}
+.pr{font-size:1.2rem;font-weight:800;margin-top:auto;padding-top:6px}
+.pr s{font-size:.78rem;color:var(--mu);font-weight:400;margin-left:6px}
+.b .btn{margin-top:8px;padding:9px}
+.row{display:flex;gap:8px;align-items:center}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:40;display:none;align-items:flex-end}
+.sheet.on{display:flex}
+.sh{background:var(--card);width:100%;max-height:88%;overflow:auto;border-radius:20px 20px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom,0px));max-width:640px;margin:0 auto}
+.li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--ln)}
+.q button{width:32px;height:32px;border-radius:8px;border:1px solid var(--ln);background:var(--card);color:var(--tx);font-size:1.1rem}
+.sh input,.sh select{padding:9px;margin:3px 0;border-radius:8px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);max-width:100%;font-size:.95rem}
+.ct{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:18px;margin-top:22px;line-height:1.7}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:25;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--ln)}
+.bar a{flex:1}
+footer{text-align:center;color:var(--mu);font-size:.82rem;padding:22px 0}
+footer button{background:none;border:0;color:var(--mu);font-size:.75rem;text-decoration:underline;cursor:pointer}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-phone" viewBox="0 0 64 64"><rect x="18" y="4" width="28" height="56" rx="7" fill="#3052ff"/><rect x="21" y="10" width="22" height="40" rx="3" fill="#cfe0ff"/><circle cx="32" cy="28" r="9" fill="#ffb703"/></symbol>
+<symbol id="i-tv" viewBox="0 0 64 64"><rect x="5" y="10" width="54" height="34" rx="4" fill="#151a33"/><rect x="8" y="13" width="48" height="28" rx="2" fill="#4cc9f0"/><path d="M8 34l14-12 12 10 8-6 14 10v5H8z" fill="#3052ff"/><rect x="18" y="50" width="28" height="4" rx="2" fill="#151a33"/></symbol>
+<symbol id="i-audio" viewBox="0 0 64 64"><path d="M12 38V30a20 20 0 0140 0v8" fill="none" stroke="#151a33" stroke-width="5" stroke-linecap="round"/><rect x="8" y="36" width="12" height="20" rx="5" fill="#7a3cff"/><rect x="44" y="36" width="12" height="20" rx="5" fill="#7a3cff"/></symbol>
+<symbol id="i-plug" viewBox="0 0 64 64"><rect x="20" y="22" width="24" height="22" rx="6" fill="#ffb703"/><rect x="25" y="8" width="5" height="16" rx="2" fill="#151a33"/><rect x="34" y="8" width="5" height="16" rx="2" fill="#151a33"/><path d="M32 44v8c0 6 8 6 8 12" fill="none" stroke="#151a33" stroke-width="4" stroke-linecap="round"/></symbol>
+<symbol id="i-fan" viewBox="0 0 64 64"><circle cx="32" cy="28" r="22" fill="none" stroke="#151a33" stroke-width="3"/><path d="M32 28c-2-12 8-18 12-10 2 6-6 10-12 10zM32 28c10-6 20 2 14 10-4 4-10-2-14-10zM32 28c-4 12-16 12-16 2 0-6 8-6 16-2z" fill="#4cc9f0"/><circle cx="32" cy="28" r="4" fill="#151a33"/><rect x="29" y="50" width="6" height="8" fill="#151a33"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 64 64"><path d="M46 8a14 14 0 00-12 19L10 51a5 5 0 007 7l24-24a14 14 0 0019-12l-9 8-8-2-2-8z" fill="#7a3cff"/></symbol>
+</defs></svg>
+
+<header>
+  <div class="top"><div class="logo">Rohit <b>Electronics</b></div><div class="sp"></div><button class="cb" id="oc" aria-label="Cart">🛒<i id="cn">0</i></button></div>
+  <div class="sr"><input id="s" type="search" placeholder="Search: mobile, TV, earbuds, charger..."></div>
+</header>
+
+<div class="w">
+  <section class="hero"><h1>Urwai Gate ki bharosemand electronics dukaan</h1><p>Genuine saman, sahi daam, warranty ke saath.</p><a class="btn" href="#shop">Shopping shuru karein</a></section>
+  <div class="tr"><span>✅ Genuine saman</span><span>🛡️ Warranty</span><span>📍 Urwai Gate</span><span>💬 WhatsApp order</span></div>
+  <section id="shop"><div class="chips" id="chips"></div><div class="grid" id="grid"><p>Loading...</p></div>
+  <p class="d" style="text-align:center;margin-top:12px">Daam aur stock dukaan par badal sakte hain. Order ke baad Rohit ji confirm karenge.</p></section>
+  <section class="ct">
+    <b>Rohit Electronics</b><br>📍 Urwai Gate<br>📞 <a href="tel:+918367373776" style="color:inherit">+91 83673 73776</a><br>🕘 Roz subah 10 baje se raat 9 baje tak<br>
+    <a class="btn" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=Rohit+Electronics+Urwai+Gate" target="_blank" rel="noopener">🗺️ Map me dekhein</a>
+  </section>
+  <footer>© <span id="y">2026</span> Rohit Electronics. Sabhi adhikar surakshit.<br><button id="adm">Admin</button></footer>
+</div>
+
+<div class="bar"><a class="btn" href="tel:+918367373776">📞 Call</a><a class="btn g" href="https://wa.me/918367373776" target="_blank" rel="noopener">💬 WhatsApp</a></div>
+
+<div class="sheet" id="cs"><div class="sh"><div class="row" style="justify-content:space-between"><h3 style="margin:0">🛒 Aapka cart</h3><button class="chip cx">Band</button></div><div id="cl"></div><div class="li"><b>Total</b><b id="ct">₹0</b></div><p class="d">Naam aur address WhatsApp me likh dena.</p><a class="btn g" id="go" style="display:block" target="_blank" rel="noopener">💬 WhatsApp pe order karein</a></div></div>
+<div class="sheet" id="ds"><div class="sh"><div class="row" style="justify-content:flex-end"><button class="chip cx">Band</button></div><div id="ab"></div></div></div>
+
+<script>
+var O='rohit123-lgtm',R='Rohitelectronics-',N='918367373776',P=[],C={},E=[],cat='Sab',q='',tk='',sha='';
+var IC={Mobiles:'i-phone',TV:'i-tv',Audio:'i-audio',Accessories:'i-plug',Appliances:'i-fan',Repair:'i-wrench'};
+function $(i){return document.getElementById(i)}
+function rs(n){return '\u20b9'+Number(n).toLocaleString('en-IN')}
+try{C=JSON.parse(localStorage.getItem('rc')||'{}');tk=localStorage.getItem('gt')||''}catch(e){}
+function sv(){try{localStorage.setItem('rc',JSON.stringify(C))}catch(e){}}
+function chips(){$('chips').innerHTML=['Sab'].concat(Object.keys(IC)).map(function(c){return "<button class='chip"+(c==cat?" on":"")+"' data-c='"+c+"'>"+c+"</button>"}).join('')}
+function show(){var l=P.filter(function(p){return(cat=='Sab'||p.c==cat)&&(p.n+' '+p.d).toLowerCase().indexOf(q)>-1});
+$('grid').innerHTML=l.length?l.map(function(p){var o=p.m>p.p?Math.round((1-p.p/p.m)*100):0;
+return "<div class='p'><div class='im'>"+(o?"<span class='off'>-"+o+"%</span>":"")+(p.img?"<img src='"+p.img+"' alt=''>":"<svg><use href='#"+(IC[p.c]||'i-plug')+"'/></svg>")+"</div><div class='b'><h3>"+p.n+"</h3><div class='d'>"+p.d+"</div><div class='pr'>"+rs(p.p)+(o?"<s>"+rs(p.m)+"</s>":"")+"</div><button class='btn' data-a='"+p.id+"'>Cart me daalein</button></div></div>"}).join(''):"<p>Koi product nahi mila.</p>"}
+function cart(){var t=0,n=0,h='',tx=['Namaste, mujhe ye order karna hai:'];
+P.forEach(function(p){var k=C[p.id];if(k){t+=k*p.p;n+=k;tx.push('- '+p.n+' x '+k+' = '+rs(k*p.p));h+="<div class='li'><div><b>"+p.n+"</b><div class='d'>"+rs(p.p)+"</div></div><div class='q row'><button data-m='"+p.id+"'>\u2212</button><b>"+k+"</b><button data-a='"+p.id+"'>+</button></div></div>"}});
+tx.push('Total: '+rs(t),'Naam:','Address:');
+$('cn').textContent=n;$('cn').style.display=n?'':'none';$('cl').innerHTML=h||'<p>Cart khali hai.</p>';$('ct').textContent=rs(t);
+$('go').style.display=n?'block':'none';$('go').href='https://wa.me/'+N+'?text='+encodeURIComponent(tx.join('\n'))}
+function gh(path,o){o=o||{};o.headers={Authorization:'Bearer '+tk,Accept:'application/vnd.github+json','Content-Type':'application/json'};
+return fetch('https://api.github.com/repos/'+O+'/'+R+'/contents/'+path,o).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
+function cl(s){return String(s).replace(/[<>&'"]/g,'')}
+function ar(msg){var h='<h3>Admin: products</h3>';
+E.forEach(function(p,i){var d="data-i='"+i+"' ";h+="<div class='li' style='display:block'><input "+d+"data-f='n' value='"+p.n+"' placeholder='Naam' style='width:100%'><input "+d+"data-f='d' value='"+p.d+"' placeholder='Chhota description' style='width:100%'><div class='row'>\u20b9<input type='number' "+d+"data-f='p' value='"+p.p+"' style='width:90px'> MRP<input type='number' "+d+"data-f='m' value='"+(p.m||'')+"' style='width:90px'></div><select "+d+"data-f='c'>"+Object.keys(IC).map(function(c){return '<option'+(c==p.c?' selected':'')+'>'+c+'</option>'}).join('')+"</select> <label class='chip'>\ud83d\udcf7 Photo"+(p.img?' \u2714':'')+"<input type='file' accept='image/*' "+d+"hidden></label> <button class='chip' data-x='"+i+"'>\ud83d\uddd1\ufe0f</button></div>"});
+h+="<p><button class='btn' data-ad='new'>+ Naya product</button> <button class='btn g' data-ad='save'>Save</button> <button class='chip' data-ad='out'>Logout</button></p><p class='d'>"+(msg||'')+"</p>";$('ab').innerHTML=h}
+async function adm(){$('ds').classList.add('on');
+if(!tk){$('ab').innerHTML="<h3>Admin login</h3><p class='d'>GitHub token paste karein. Ye sirf is phone me save hoga.</p><input id='tk' placeholder='github_pat_...' style='width:100%'> <button class='btn' data-ad='in'>Login</button>";return}
+sha='';E=[];try{var j=await gh('products.json');sha=j.sha;E=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\s/g,'')),function(c){return c.charCodeAt(0)})));ar()}catch(x){if(x.message=='404'){E=JSON.parse(JSON.stringify(DEF));sha='new';ar('products.json repo me nahi mili. Save karoge to ban jayegi.')}else ar('Load nahi hua ('+x.message+'). Token check karein.')}}
+async function svj(){if(!sha)return ar('Pehle products load hone chahiye.');ar('Save ho raha hai...');
+try{var b=btoa(unescape(encodeURIComponent(JSON.stringify(E,null,1))));var j=await gh('products.json',{method:'PUT',body:JSON.stringify(sha=='new'?{message:'Update products',content:b}:{message:'Update products',content:b,sha:sha})});sha=j.content.sha;P=E.map(function(x){return Object.assign({},x)});show();cart();ar('Save ho gaya \u2714 1-2 minute me sabko dikhega.')}catch(x){ar('Save nahi hua ('+x.message+')')}}
+function rz(f){return new Promise(function(ok){var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var s=Math.min(1,700/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',.8).split(',')[1])};im.src=r.result};r.readAsDataURL(f)})}
+async function up(i,f){ar('Photo upload ho rahi hai...');try{var b=await rz(f),n='img/'+E[i].id+'-'+Date.now()+'.jpg';await gh(n,{method:'PUT',body:JSON.stringify({message:'photo',content:b})});E[i].img=n;ar('Photo ho gayi. Ab Save dabayein.')}catch(x){ar('Photo nahi gayi ('+x.message+')')}}
+document.addEventListener('click',function(e){var t=e.target;
+if(t.classList.contains('cx')||t.classList.contains('sheet')){document.querySelectorAll('.sheet').forEach(function(s){s.classList.remove('on')});return}
+t=t.closest('[data-c],[data-a],[data-m],[data-x],[data-ad],#oc,#adm');if(!t)return;var d=t.dataset;
+if(d.c){cat=d.c;chips();show()}
+else if(d.a){C[d.a]=(C[d.a]||0)+1;sv();cart();if(t.classList.contains('btn')){var o=t.textContent;t.textContent='\u2714 Add ho gaya';setTimeout(function(){t.textContent=o},900)}}
+else if(d.m){C[d.m]=(C[d.m]||1)-1;if(C[d.m]<1)delete C[d.m];sv();cart()}
+else if(t.id=='oc'){$('cs').classList.add('on')}
+else if(t.id=='adm'){adm()}
+else if(d.x){E.splice(+d.x,1);ar()}
+else if(d.ad=='new'){E.unshift({id:Date.now().toString(36),n:'Naya product',d:'',p:0,m:0,c:'Mobiles',img:''});ar()}
+else if(d.ad=='save'){svj()}
+else if(d.ad=='in'){tk=$('tk').value.trim();try{localStorage.setItem('gt',tk)}catch(x){}adm()}
+else if(d.ad=='out'){tk='';try{localStorage.removeItem('gt')}catch(x){}$('ds').classList.remove('on')}});
+$('ab').addEventListener('input',function(e){var t=e.target,f=t.dataset.f;if(!f)return;var v=t.value;E[+t.dataset.i][f]=(f=='p'||f=='m')?Number(v)||0:cl(v)});
+$('ab').addEventListener('change',function(e){var t=e.target;if(t.type=='file'&&t.files[0])up(+t.dataset.i,t.files[0])});
+$('s').oninput=function(){q=this.value.toLowerCase();show()};
+$('y').textContent=new Date().getFullYear();
+chips();cart();
+var DEF=[{"id":"a1","n":"Smartphone 6GB/128GB","d":"Bada display, fast charging","p":10999,"m":0,"c":"Mobiles","img":""},{"id":"a2","n":"Smartphone 4GB/64GB","d":"Budget friendly, daily use","p":7499,"m":0,"c":"Mobiles","img":""},{"id":"b1","n":"32 inch LED Smart TV","d":"HD, WiFi, apps","p":12999,"m":0,"c":"TV","img":""},{"id":"b2","n":"43 inch 4K Smart TV","d":"Ultra HD, Android TV","p":23999,"m":0,"c":"TV","img":""},{"id":"c1","n":"Bluetooth Earbuds","d":"Mic ke saath, lamba battery","p":799,"m":0,"c":"Audio","img":""},{"id":"c2","n":"Bluetooth Speaker","d":"Tez aawaz, portable","p":1299,"m":0,"c":"Audio","img":""},{"id":"c3","n":"Wireless Neckband","d":"Gym aur travel ke liye","p":599,"m":0,"c":"Audio","img":""},{"id":"d1","n":"33W Fast Charger","d":"Cable ke saath","p":499,"m":0,"c":"Accessories","img":""},{"id":"d2","n":"Power Bank 10000mAh","d":"Do USB port","p":999,"m":0,"c":"Accessories","img":""},{"id":"e1","n":"Table Fan","d":"Tez hawa, kam bijli","p":1399,"m":0,"c":"Appliances","img":""},{"id":"e2","n":"Dry Iron","d":"Non stick plate","p":799,"m":0,"c":"Appliances","img":""},{"id":"f1","n":"Mobile Repair (se shuru)","d":"Screen, battery, charging port","p":199,"m":0,"c":"Repair","img":""}];
+fetch('products.json?'+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){P=d;show();cart()}).catch(function(){P=DEF;show();cart()});
+</script>
+</body>
+</html>
